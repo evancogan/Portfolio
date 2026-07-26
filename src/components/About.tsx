@@ -19,6 +19,7 @@ export default function About() {
         scrollTrigger: {
           trigger: sectionRef.current,
           start: 'top 80%',
+          once: true,
         },
       }
     );

@@ -30,6 +30,7 @@ export default function Skills() {
         scrollTrigger: {
           trigger: sectionRef.current,
           start: 'top 80%',
+          once: true,
         },
       }
     );
@@ -47,6 +48,7 @@ export default function Skills() {
           scrollTrigger: {
             trigger: cardsRef.current,
             start: 'top 85%',
+            once: true,
           },
         }
       );

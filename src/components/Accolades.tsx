@@ -20,6 +20,7 @@ export default function Accolades() {
         scrollTrigger: {
           trigger: sectionRef.current,
           start: 'top 80%',
+          once: true,
         },
       }
     );
