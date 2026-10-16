@@ -7,20 +7,23 @@ import About from './components/About'
 import Accolades from './components/Accolades'
 import Certifications from './components/Certifications'
 import Contact from './components/Contact'
+import Footer from './components/Footer'
+import { certifications } from './data/content'
 
 function App() {
   return (
     <>
       <Navbar />
-      <main>
+      <main id="top">
         <Hero />
         <Projects />
         <Skills />
         <About />
         <Accolades />
-        <Certifications />
+        {certifications.length > 0 && <Certifications />}
         <Contact />
       </main>
+      <Footer />
     </>
   )
 }

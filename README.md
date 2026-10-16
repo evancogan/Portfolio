@@ -1,6 +1,6 @@
 # Portfolio
 
-> **Work in progress.** Check back later.
+Personal portfolio for Evan J. Cogan. All text content (projects, skills, certifications) lives in `src/data/content.ts`.
 
 Built with Vite, React 19, TypeScript and GSAP.
 

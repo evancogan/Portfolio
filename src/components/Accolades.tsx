@@ -1,34 +1,14 @@
-import { useEffect, useRef } from 'react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
-
-gsap.registerPlugin(ScrollTrigger);
+import { useRef } from 'react';
+import { useReveal } from '../hooks/useReveal';
 
 export default function Accolades() {
   const sectionRef = useRef<HTMLElement>(null);
-  const cardRef = useRef<HTMLDivElement>(null);
-
-  useEffect(() => {
-    gsap.fromTo(
-      cardRef.current,
-      { opacity: 0, scale: 0.9 },
-      {
-        opacity: 1,
-        scale: 1,
-        duration: 0.8,
-        ease: 'back.out(1.4)',
-        scrollTrigger: {
-          trigger: sectionRef.current,
-          start: 'top 80%',
-        },
-      }
-    );
-  }, []);
+  useReveal(sectionRef, '.accolade__card');
 
   return (
     <section ref={sectionRef} id="accolades" className="section">
       <h2 className="section__title">Accolades</h2>
-      <div ref={cardRef} className="accolade__card">
+      <div className="accolade__card">
         <span className="accolade__gpa">4.0</span>
         <p className="accolade__label">Cumulative GPA</p>
         <p className="accolade__desc">
