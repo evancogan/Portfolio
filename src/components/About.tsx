@@ -27,7 +27,22 @@ export default function About() {
   return (
     <section ref={sectionRef} id="about" className="section">
       <h2 className="section__title">About Me</h2>
-      <p className="section__placeholder">More about me coming soon!</p>
+      <p className="section__intro">
+        I&apos;m a software engineer based in Jamesville, New York, working for myself
+        on full-stack applications, games and performance-minded tools. I like taking a
+        problem from first principles to a working, tested result.
+      </p>
+      <h3 className="about__subtitle">Education</h3>
+      <ul className="education__list">
+        <li className="education__item">
+          <span className="education__school">Southern New Hampshire University</span>
+          <span className="education__detail">Computer Science</span>
+        </li>
+        <li className="education__item">
+          <span className="education__school">Syracuse University</span>
+          <span className="education__detail">Starting Spring 2027</span>
+        </li>
+      </ul>
     </section>
   );
 }

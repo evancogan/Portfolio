@@ -20,9 +20,9 @@ export default function Hero() {
     <section ref={sectionRef} className="hero section">
       <div className="hero__content">
         <h1 ref={headingRef} className="hero__name">Evan Cogan</h1>
-        <p ref={roleRef} className="hero__role">Front-End Developer</p>
+        <p ref={roleRef} className="hero__role">Software Engineer</p>
         <p ref={valueRef} className="hero__value">
-          I craft fast, beautiful web experiences that turn complex ideas into intuitive interfaces.
+          I build software from the interface down to the GPU, with a focus on clean, well-tested code.
         </p>
         <a ref={ctaRef} href="#contact" className="hero__cta btn">
           Get in Touch

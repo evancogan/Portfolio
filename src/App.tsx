@@ -5,7 +5,6 @@ import Projects from './components/Projects'
 import Skills from './components/Skills'
 import About from './components/About'
 import Accolades from './components/Accolades'
-import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 
 function App() {
@@ -18,7 +17,6 @@ function App() {
         <Skills />
         <About />
         <Accolades />
-        <Certifications />
         <Contact />
       </main>
     </>
