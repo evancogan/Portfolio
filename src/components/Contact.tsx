@@ -37,6 +37,9 @@ export default function Contact() {
           <a href="https://github.com/evancogan" target="_blank" rel="noopener noreferrer">
             GitHub
           </a>
+          <a href="/Evan-Cogan-Resume.pdf" download>
+            Résumé (PDF)
+          </a>
           <a
             href="https://www.linkedin.com/in/evan-cogan-579682445"
             target="_blank"

@@ -6,7 +6,7 @@ export default function Hero() {
   const headingRef = useRef<HTMLHeadingElement>(null);
   const roleRef = useRef<HTMLParagraphElement>(null);
   const valueRef = useRef<HTMLParagraphElement>(null);
-  const ctaRef = useRef<HTMLAnchorElement>(null);
+  const ctaRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
@@ -24,9 +24,14 @@ export default function Hero() {
         <p ref={valueRef} className="hero__value">
           I build software from the interface down to the GPU, with a focus on clean, well-tested code.
         </p>
-        <a ref={ctaRef} href="#contact" className="hero__cta btn">
-          Get in Touch
-        </a>
+        <div ref={ctaRef} className="hero__actions">
+          <a href="#contact" className="btn">
+            Get in Touch
+          </a>
+          <a href="/Evan-Cogan-Resume.pdf" download className="btn btn--outline">
+            Download Résumé
+          </a>
+        </div>
       </div>
     </section>
   );
