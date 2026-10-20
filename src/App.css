@@ -6,10 +6,12 @@
   overflow: hidden;
 }
 
+/* Taller than the viewport and shifted up so the subject sits nearer centre without a gap at the bottom. */
 .bg-video__media {
   width: 100%;
-  height: 100%;
+  height: calc(100% + 15vh);
   object-fit: cover;
+  transform: translateY(-15vh);
 }
 
 .bg-video__overlay {
