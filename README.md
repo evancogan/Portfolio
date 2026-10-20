@@ -19,3 +19,4 @@ npm run preview
 - **Hidden nav is not a mobile nav.** The template hid the links under 640px with `display: none` and never added a replacement, so phones had no way to move around. Hiding is not the same as adapting; check every breakpoint for a way back in.
 - **GSAP ignores CSS motion preferences.** Inline styles set by GSAP bypass `prefers-reduced-motion` in CSS, so the guard has to live in JS (`gsap.globalTimeline.timeScale`) alongside the CSS one.
 - **A GitHub number needs its right label.** The profile's 337 counts commits, PRs and issues together, so the site says "contributions", not "commits".
+- **Scroll-scrubbed video needs a keyframe on every frame.** Normal encodes only have a keyframe every few seconds, so seeking to the frame under the scroll position stutters. Re-encoding with `ffmpeg -g 1 -keyint_min 1` makes every seek instant. Verifying it headlessly also needs a server that answers HTTP Range requests, or the browser reports nothing seekable.
