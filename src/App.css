@@ -6,12 +6,12 @@
   overflow: hidden;
 }
 
-/* Taller than the viewport and shifted up so the subject sits nearer centre without a gap at the bottom. */
+/* Wide screens crop the 4:3 clip top and bottom; pinning the top keeps the subject's head in frame. */
 .bg-video__media {
   width: 100%;
-  height: calc(100% + 15vh);
+  height: 100%;
   object-fit: cover;
-  transform: translateY(-15vh);
+  object-position: 50% 0%;
 }
 
 .bg-video__overlay {
