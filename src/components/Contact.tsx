@@ -37,9 +37,6 @@ export default function Contact() {
           <a href="https://github.com/evancogan" target="_blank" rel="noopener noreferrer">
             GitHub
           </a>
-          <a href="/Evan-Cogan-Resume.pdf" download>
-            Résumé (PDF)
-          </a>
           <a
             href="https://www.linkedin.com/in/evan-cogan-579682445"
             target="_blank"
@@ -48,6 +45,28 @@ export default function Contact() {
             LinkedIn
           </a>
         </p>
+        <figure className="resume">
+          <a
+            href="/Evan-Cogan-Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="resume__preview"
+            aria-label="Open résumé PDF in a new tab"
+          >
+            <img
+              src="/Evan-Cogan-Resume-preview.jpg"
+              alt="Preview of Evan Cogan's one-page résumé"
+              width={800}
+              height={1036}
+              loading="lazy"
+            />
+          </a>
+          <figcaption>
+            <a href="/Evan-Cogan-Resume.pdf" download className="btn btn--outline">
+              Download Résumé
+            </a>
+          </figcaption>
+        </figure>
       </div>
     </section>
   );

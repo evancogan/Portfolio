@@ -70,7 +70,8 @@
 .navbar__link:focus-visible,
 .navbar__toggle:focus-visible,
 .btn:focus-visible,
-.project__link:focus-visible {
+.project__link:focus-visible,
+.resume__preview:focus-visible {
   outline: 2px solid var(--color-accent-light);
   outline-offset: 3px;
 }
@@ -353,6 +354,35 @@
   justify-content: center;
   gap: 1.5rem;
   margin-top: 1.5rem;
+}
+
+.resume {
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.resume__preview {
+  display: block;
+  width: min(360px, 100%);
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.resume__preview:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-accent);
+}
+
+.resume__preview img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 /* ── Responsive ────────────────────────────── */
